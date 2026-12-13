@@ -4,6 +4,9 @@ Changelog
 2.7.0 (unreleased)
 ------------------
 
+- Migrate AutoImportLog to Dexterity
+- Add getProgress index to the sample catalog so the Progress column of the
+  samples listing is sorted by the catalog
 - #3107 Fix ASTM results attributed to a retired instrument registration
 - #3101 Fix the reindex of client-tree content rereading the catalog metadata
 - #3100 Fix moving the contents of objects migrated to Dexterity
